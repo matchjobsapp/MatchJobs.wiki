@@ -51,4 +51,4 @@ O cadastro do login do profissional deverá ser armazenado no Google Firebase, s
        “avançado”: “ingles avançado”,
           },
 
-Criado por Edson B. de Oliveira
+Montado por Edson B. de Oliveira
