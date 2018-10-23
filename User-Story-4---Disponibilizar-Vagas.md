@@ -14,8 +14,7 @@ Todos os currículos das pessoas que se candidataram às vagas da empresa ficar�
 
 
 
-
-Criado por Rafaela da Silva
+Monado por Rafaela da Silva
 
 
 
