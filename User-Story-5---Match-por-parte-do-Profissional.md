@@ -5,7 +5,7 @@ Especificação Técnica
 Nas vagas exibidas para o profissional, ele terá acesso à uma breve descrição da vaga com o nome da vaga, cidade, ramo da empresa, nome da empresa, caso essa deseje exibir para a vaga e, os principais requisitos da vaga para decidir se a vaga lhe interessa, clicando no botão A, de “apply”, em verde, ou arrastando a vaga para a direita, caso não interesse, no botão D em vermelho, de “deny” ou arrastando para a esquerda.
 
 
-Criado por Ernandes Pedro
+Montado por Ernandes Pedro
 
 
 
